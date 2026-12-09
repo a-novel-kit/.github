@@ -9,8 +9,8 @@ and the tooling that builds, tests and ships it. Set up your machine with the
 - **[The board](https://a-novel-kit.github.io/stack/process/board)** is how work is planned,
   tracked, landed and released. Both organizations run it.
 
-Each repository adds its own `CONTRIBUTING.md`. The product's concepts live in
-[`a-novel`'s contributor documentation](https://github.com/a-novel/.github/blob/master/CONTRIBUTING.md).
+Each repository adds its own `CONTRIBUTING.md`. The product's concepts live in the guide's
+[Services](https://a-novel-kit.github.io/stack/architecture/services) page.
 
 ## Questions?
 
